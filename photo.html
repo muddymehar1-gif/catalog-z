@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 5</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+       <link rel="stylesheet" href="style.css">
+    <style>
+        .photo-detail {
+            display: flex;
+            padding: 10px;
+            gap: 20px;
+            padding-top: 70px;
+        }
+
+        .photo-detail img {
+            width: 820px;
+        }
+
+        .photodesc {
+            display: flex;
+            flex-direction: column;
+            margin-top: 92px;
+            background-color: #eeeeee;
+            padding: 30px 60px;
+            color: #999;
+        }
+
+        .photodesc a {
+            text-decoration: none;
+            color: #009999;
+        }
+
+        .photodesc p {
+            font-size: 16px;
+            font-weight: 100;
+        }
+
+        .tags a {
+            margin-right: 20px;
+            padding-bottom: 40px;
+        }
+
+        .pd-header {
+            font-size: 2rem;
+            font-weight: 400;
+            color: #009999;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="#" class="logo">
+            <i class="fa fa-film"></i>
+            <span>Catalog-Z</span>
+        </a>
+        <div>
+            <a href="index.html" class="navlink active photos-link">Photos</a>
+            <a href="videos.html" class="navlink video-link">Videos</a>
+            <a href="about.html" class="navlink about-link">About</a>
+            <a href="contact.html" class="navlink contact-link">Contact</a>
+        </div>
+    </nav>
+    <div>
+        <div
+            style="visibility: visible; z-index: -100; position: fixed; top: 0px; left: 0px; overflow: hidden; transform: translate3d(0px, 64.6546px, 0px); height: 200px; width: 1390.18px;">
+            <img class="parallax-slider" src="images/hero.jpg"
+                style="transform: translate3d(0px, -215.724px, 0px); position: absolute; height: 579px; width: 1390.18px; max-width: none;">
+        </div>
+    </div>
+    <div class="searchcontainer">
+        <div class="searchbox">
+            <input type="text" placeholder="Search" class="search-input">
+            <button class="searchbtn"><i class="fa fa-search searchicon"></i></button>
+        </div>
+    </div>
+
+    <div class="photos-container">
+        <div class="photo-detail">
+            <div>
+                <h2 class="pd-header">Photo title goes here</h2>
+                <img src="images/img-06.jpg" alt="">
+            </div>
+            <div class="photodesc">
+                <p>Please support us by making a PayPal donation. Nam ex nibh, efficitur eget libero ut, placerat
+                    aliquet justo. Cras nec varius leo.</p>
+                <button style="margin: 40px;" class="pagbtn">Download</button>
+                <p style="color: #666;">Dimension: <a href="">1920x1080</a> &nbsp;&nbsp;&nbsp;&nbsp;Format: <a
+                        href="">JPG</a></p>
+                <h2>License</h2>
+                <p>Free for both personal and commercial use. No need to pay anything. No need to make any attribution.
+                </p>
+                <h2>Tags</h2>
+                <div class="tags">
+                    <a href=""> Cloud </a>
+                    <a href=""> Bluesky </a>
+                    <a href=""> Nature </a>
+                    <a href=""> Background </a>
+                    <a href=""> Timelapse </a>
+                    <a href=""> Night </a>
+                    <a href=""> Real </a>
+                    <a href=""> Estate</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="photos-header">
+            <div class="pc ph-text">
+                Related Photos
+            </div>
+            <div class="pc">
+            </div>
+        </div>
+
+        <div class="photos">
+
+            <a href="photo.html" class="photo">
+                <div class="photo-img">
+                    <img src="images/img-09.jpg" alt="">
+                    <div class="photo-desc">ABSTRACT</div>
+                </div>
+                <div class="photo-footer">
+                    <span> 24 Sep 2020</span>
+                    <span> 16,008 views</span>
+                </div>
+            </a>
+            <a href="photo.html" class="photo">
+                <div class="photo-img">
+                    <img src="images/img-10.jpg" alt="">
+                    <div class="photo-desc">FLOWERS</div>
+                </div>
+                <div class="photo-footer">
+                    <span> 24 Sep 2020</span>
+                    <span> 16,008 views</span>
+                </div>
+            </a>
+            <a href="photo.html" class="photo">
+                <div class="photo-img">
+                    <img src="images/img-11.jpg" alt="">
+                    <div class="photo-desc">ROSY</div>
+                </div>
+                <div class="photo-footer">
+                    <span> 24 Sep 2020</span>
+                    <span> 16,008 views</span>
+                </div>
+            </a>
+            <a href="photo.html" class="photo">
+                <div class="photo-img">
+                    <img src="images/img-12.jpg" alt="">
+                    <div class="photo-desc">ROCKI</div>
+                </div>
+                <div class="photo-footer">
+                    <span> 24 Sep 2020</span>
+                    <span> 16,008 views</span>
+                </div>
+            </a>
+            <a href="photo.html" class="photo">
+                <div class="photo-img">
+                    <img src="images/img-13.jpg" alt="">
+                    <div class="photo-desc">PURPLE</div>
+                </div>
+                <div class="photo-footer">
+                    <span> 24 Sep 2020</span>
+                    <span> 16,008 views</span>
+                </div>
+            </a>
+            <a href="photo.html" class="photo">
+                <div class="photo-img">
+                    <img src="images/img-14.jpg" alt="">
+                    <div class="photo-desc">SEA</div>
+                </div>
+                <div class="photo-footer">
+                    <span> 24 Sep 2020</span>
+                    <span> 16,008 views</span>
+                </div>
+            </a>
+            <a href="photo.html" class="photo">
+                <div class="photo-img">
+                    <img src="images/img-15.jpg" alt="">
+                    <div class="photo-desc">TURTLE</div>
+                </div>
+                <div class="photo-footer">
+                    <span> 24 Sep 2020</span>
+                    <span> 16,008 views</span>
+                </div>
+            </a>
+            <a href="photo.html" class="photo">
+                <div class="photo-img">
+                    <img src="images/img-16.jpg" alt="">
+                    <div class="photo-desc">PEACE</div>
+                </div>
+                <div class="photo-footer">
+                    <span> 24 Sep 2020</span>
+                    <span> 16,008 views</span>
+                </div>
+            </a>
+        </div>
+
+        <div class="pagination">
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <div class="footer-content">
+            <div class="footer-1">
+                <h4>About Catalog-Z</h4>
+                <p class="footer-desc">
+                    Catalog-Z is free Bootstrap 5 Alpha 2 HTML Template for video and photo websites. You can freely use
+                    this TemplateMo layout for a front-end integration with any kind of CMS website.
+                </p>
+            </div>
+            <div class="footer-2">
+                <div class="footer-links">
+                    <h4>Our Links</h4>
+                    <a href="" class="footer-links-nav">Advertise</a>
+                    <a href="" class="footer-links-nav">Support</a>
+                    <a href="" class="footer-links-nav">Our Company</a>
+                    <a href="" class="footer-links-nav">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <div class="footer-icons">
+                        <a href="" class="socialicons"><i class="fa fa-facebook"></i></a>
+                        <a href="" class="socialicons"><i class="fa fa-twitter"></i></a>
+                        <a href="" class="socialicons"><i class="fa fa-instagram"></i></a>
+                        <a href="" class="socialicons"><i class="fa fa-pinterest"></i></i></a>
+                    </div>
+                    <div class="footer-termscondition">
+                        <a href="" class="footer-links-nav">Terms of Use</a>
+                        <a href="" class="footer-links-nav">Privacy Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <span>Copyright 2020 Catalog-Z Company. All rights reserved.</span>
+            <span>Designed by TemplateMo</span>
+        </div>
+    </div>
+
+</body>
+
+</html>
